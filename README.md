@@ -50,7 +50,7 @@ Tool that extracts resume text, analyzes keywords, and gives ATS compatibility s
 
 ## **Featured Repositories**
 
-* 🔗 **Sign Language Detection** → *(Add link later)*
+* 🔗 **Sign Language Detection** → *https://github.com/abusinannaufalk/Sign-Language-Detection-And-Translation/blob/main/README.md*
 * 🔗 **SilentScribe** → *(Add link later)*
 * 🔗 **AI Chatbot (GPT API)** → *(Add link later)*
 * 🔗 **ATS Resume Monitor** → *(Add link later)*
